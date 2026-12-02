@@ -5,7 +5,8 @@ var assembliesByYear = new Dictionary<uint, Assembly>
 {
     [2020] = Assembly.GetAssembly(typeof(AoC_2020.Base2020Day))!,
     [2021] = Assembly.GetAssembly(typeof(AoC_2021.Base2021Day))!,
-    [2022] = Assembly.GetAssembly(typeof(AoC_2022.Day02))!
+    [2022] = Assembly.GetAssembly(typeof(AoC_2022.Day02))!,
+    [2026] = Assembly.GetAssembly(typeof(AoC_2026.Day01))!
 };
 
 List<Assembly> Assemblies(uint year) =>
